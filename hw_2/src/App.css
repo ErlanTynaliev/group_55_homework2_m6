@@ -1,0 +1,44 @@
+body {
+  display: flex;
+  justify-content: center;
+  background-color: gray;
+}
+
+h1 {
+  text-align: center;
+}
+
+.users-page {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.user-card {
+  background-color: lightgray;
+  color: black;
+  cursor: pointer;
+  width: 300px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  border: 2px solid black;
+}
+.user-card img {
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+}
+
+.users-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: lightgray;
+  color: black;
+  padding: 20px;
+  border: 2px solid black;
+}
